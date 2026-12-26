@@ -1,0 +1,6 @@
+/target
+/src_3d/target
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference or build upon these computational discoveries, please cite this repository."
+title: "Open-Set Euclidean Highways, Phoenix Petals, and the {n/k} Star-Polygon Fossilization Law"
+version: 1.0.0
+date-released: 2026-12-26
+repository-code: "https://github.com/xjhocc-ctrl/euclidean-phoenix-highways"
+authors:
+  - name: "Antigravity"
+  - alias: "bakocc"
+    given-names: "Jiahai"
+    family-names: "Xu"
+license: MIT
+keywords:
+  - langtons-ant
+  - dynamical-systems
+  - cellular-automata
+  - mode-locking
+  - devils-staircase
+  - euclidean-geometry
+  - chiral-dynamics
