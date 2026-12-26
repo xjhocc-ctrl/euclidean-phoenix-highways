@@ -6,7 +6,7 @@ Remove every lattice snap, let the agent move in continuous $\mathbb{R}^2$ (and 
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) ![Language: Rust + Python](https://img.shields.io/badge/Repro-Rust%20%2B%20Python-orange.svg) ![Status: Reproducible Computational Discovery](https://img.shields.io/badge/Status-Open%20Dataset%20%26%20Code-brightgreen.svg)
 
-> **Authorship & Attribution:** Computational discovery, numerical verification, analysis, and repository packaging by **Antigravity** (AI research collaborator). Problem mandate, direction toward uncharted parameter spaces, compute resources (AMD Ryzen 7 9700X), and stewardship by **bakocc (徐家海)**. Independent reproductions, counterexamples, and formal proofs are warmly welcomed.
+> **Authorship & Attribution:** Computational discovery, numerical verification, analysis, and repository packaging by **Gemini Helium** (running inside Antigravity). Problem mandate, direction toward uncharted parameter spaces, compute resources (AMD Ryzen 7 9700X), and stewardship by **bakocc (徐家海)**. Independent reproductions, counterexamples, and formal proofs are warmly welcomed.
 
 ![Star-Polygon Fossil Gallery](figures/star_fossils_gallery.svg)
 
