@@ -20,7 +20,7 @@ Remove every lattice snap, let the agent move in continuous $\mathbb{R}^2$ (and 
 | **Multi-radius universality** | Giant `ε = ±1°` ring-highways across every radius | 34,656 universes, `r ∈ [0.30, 0.60]` (1.56B steps) |
 | **Phoenix Petals & 50M evolution** | 44 petals (`maxR = 1,365.2`) → exact `P = 60` fossil | `(106°, 15°)` & `(90.05°, 90.05°)` still growing at 50M steps |
 | **`{n/k}` star-polygon fossils** | **15 / 15** fossils exactly balanced ($n_w = n_b$) | 165 resonant pairs × 5M steps; Python error `3.3e-16`–`6.0e-13` |
-| **Resonant-diagonal universality** | **91 / 92 (`98.9%`)** freeze to 1 unique species per diagonal | `+12°`, `+18°`, `+22.5°`, `+24°` + scaling `maxR · |δ| ≈ 50°` |
+| **Resonant-diagonal universality** | **91 / 92 (`98.9%`)** freeze to 1 unique species per diagonal | `+12°`, `+18°`, `+22.5°`, `+24°` + scaling `maxR · abs(δ) ≈ 50°` |
 | **3D chiral devil's staircase** | **116 / 121 (`95.9%`)** mode-locked in $\mathrm{SO}(3)\times\mathbb{R}^3$ | $\gamma \in [0^\circ, 6^\circ]$ × 3 rules × 80k steps; prime `P = 47` plateau |
 | **Curved-space control ($\mathbb{S}^2$)** | **0** surviving highways on a 2-sphere | Gauss–Bonnet holonomy destroys flat highways into chaos |
 
