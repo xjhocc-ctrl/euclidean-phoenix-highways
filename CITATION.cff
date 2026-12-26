@@ -5,7 +5,8 @@ version: 1.0.0
 date-released: 2026-12-26
 repository-code: "https://github.com/xjhocc-ctrl/euclidean-phoenix-highways"
 authors:
-  - name: "Antigravity"
+  - name: "Gemini Helium"
+    alias: "Antigravity"
   - alias: "bakocc"
     given-names: "Jiahai"
     family-names: "Xu"
